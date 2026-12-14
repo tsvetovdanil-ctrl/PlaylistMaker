@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="margin_standard">16dp</dimen>
+    <dimen name="corner_radius_standard">16dp</dimen>
+    <dimen name="icon_padding">10dp</dimen>
+    <dimen name="settings_icon_size">24dp</dimen>
+</resources>
